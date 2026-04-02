@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professionelle Landingpage</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="container">
+        <a href="#" class="logo">DeinLogo</a>
+        <nav>
+            <a href="#features">Leistungen</a>
+            <a href="#about">Über Uns</a>
+            <a href="#contact">Kontakt</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary">Jetzt Kontakt</a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+    <div class="container">
+        <h1>Wir bauen deine professionelle Website</h1>
+        <p>Modern, responsiv & maßgeschneidert für dein Business.</p>
+        <a href="#contact" class="btn btn-primary hero-btn">Los geht’s</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="features">
+    <div class="container">
+        <h2>Unsere Leistungen</h2>
+        <div class="grid">
+            <div class="feature-card">
+                <img src="assets/feature1.jpg" alt="Design">
+                <h3>Modernes Design</h3>
+                <p>Ansprechend & perfekt auf deine Zielgruppe abgestimmt.</p>
+            </div>
+            <div class="feature-card">
+                <img src="assets/feature2.jpg" alt="Responsive">
+                <h3>Responsive Layout</h3>
+                <p>Optimiert für Desktop, Tablet & Smartphone.</p>
+            </div>
+            <div class="feature-card">
+                <img src="assets/feature3.jpg" alt="SEO">
+                <h3>SEO Optimiert</h3>
+                <p>Schnell, suchmaschinenfreundlich & professionell.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <div class="container">
+        <h2>Warum wir?</h2>
+        <p>Wir kreieren Websites, die nicht nur gut aussehen, sondern Ergebnisse liefern.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Kontakt</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Dein Name" required>
+            <input type="email" name="email" placeholder="Deine E-Mail" required>
+            <textarea name="message" placeholder="Nachricht" required></textarea>
+            <button type="submit" class="btn btn-primary">Senden</button>
+        </form>
+        <p id="formResponse"></p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Dein Unternehmen - Alle Rechte vorbehalten.</p>
+    </div>
+</footer>
+
+</body>
+</html>
